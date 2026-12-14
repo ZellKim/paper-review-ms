@@ -13,6 +13,7 @@
 | 계획서 검토 | `$integrated-paper-review 확보한 자료와 관찰기간으로 목표별 분석이 가능한지, 선행 조건과 대안까지 짚어 줘.` |
 | 논증 평가 | `$integrated-paper-review 이 결론을 표 1의 결과가 뒷받침하는지 검토해 줘.` |
 | 결과 종합 | `$integrated-paper-review 연구 질문별로 주분석과 민감도 분석을 연결하고 초록의 결론을 어디까지 지지하는지 검토해 줘.` |
+| 한계와 결론 | `$integrated-paper-review 중증도를 측정하지 못한 한계가 어느 결과에 영향을 주는지, 민감도 분석으로 어디까지 확인했는지 짚어 줘.` |
 | 가설과 반례 | `$integrated-paper-review 새 가설의 전제와 예측을 먼저 짚고, 기존 설명과 구별할 관찰을 알려 줘.` |
 | 인용 검증 | `$integrated-paper-review 첨부한 원문으로만 인용을 검증해 줘. 서지는 맞지만 주장을 지지하지 않는 경우도 표시해 줘.` |
 | 수치 대조 | `$integrated-paper-review 분석 출력과 표 2, 결과 본문, 초록에서 분모와 효과 크기가 일치하는지 확인해 줘.` |
@@ -22,6 +23,7 @@
 | 통합 리뷰 | `$integrated-paper-review 원고와 부록을 검토하고 독자의 판단을 포함해 저자용 심사평을 작성해 줘.` |
 | 문장만 다듬기 | `$writing-editor 초록의 의미와 수치를 유지하면서 번역투를 다듬어 줘.` |
 | 절별 윤문 | `$writing-editor 방법과 표를 참고해 영문 결과 2문단만 다듬어 줘. 수치가 충돌하면 본문 뒤에 질문으로 남겨 줘.` |
+| 조건과 비교 대상 | `$writing-editor 긴 명사구와 삽입구를 풀어 줘. 보정 전후의 대조, 관찰 기간, 불확실성과 인용 범위를 유지해 줘.` |
 | 저자 문체 | `$writing-editor 이전 논문의 어조와 용어를 참고해 이 초록을 줄이고 교정본만 줘.` |
 | 검토와 윤문 함께 하기 | `$integrated-paper-review 논리적 비약을 검토한 다음 $writing-editor로 문장을 다듬어 줘. 검토 결과와 윤문본을 따로 보여 줘.` |
 
@@ -29,10 +31,10 @@
 
 ## 결과를 읽는 법
 
-- **[역개요와 연구설계 검토](skills/integrated-paper-review/references/argument_20261214.md)**에서는 문단의 요지와 근거를 연결합니다. 타당성 검토에서는 질문에서 필요한 분석을 찾고, 결론에서 실제 근거로 되돌아갑니다. 계획서에는 목표별로 실행에 필요한 자료와 실패 시 대안을 짚습니다.
+- **[역개요와 연구설계 검토](skills/integrated-paper-review/references/argument_20261214.md)**에서는 문단의 요지와 근거를 연결합니다. 타당성 검토에서는 질문에서 필요한 분석을 찾고, 결론에서 실제 근거로 되돌아갑니다. 계획서에는 목표별로 실행에 필요한 자료와 실패 시 대안을 짚습니다. 각 한계가 영향을 주는 결과와 실제 보완 분석을 연결해 남아 있는 불확실성을 밝힙니다.
 - **논리 검토**에서는 저자가 관찰한 사실과 해석, 반론을 구분합니다. 한 문단을 빼면 사라지는 근거나 조건을 짚고, 가설과 어긋날 관찰도 살펴봅니다.
-- **[인용·수치 대조와 심사 대응](skills/integrated-paper-review/references/evidence_20261214.md)**에서는 문헌의 존재, 서지 정보, 본문의 근거를 따로 확인합니다. 원문을 확인하지 못한 단계는 `[unverified]`와 함께 이유를 표시합니다. 수치 검산에는 실제로 대조한 구간을 밝힙니다. 심사자가 다르면 같은 질문도 별도 행에 둡니다. 문구가 바뀌었는지와 의문이 풀렸는지를 구분하고, 이전에 해결한 문제가 재발했는지도 확인합니다.
-- **[학술 윤문](skills/writing-editor/references/academic_20261214.md)**에서는 절별로 표현을 다듬고 지정한 범위만 수정합니다. 모호한 수치나 비교군은 보존하고 필요할 때만 본문 밖에 저자 확인 질문을 남깁니다. “교정본만”이면 질문을 생략합니다. 독자와 저자의 말투를 고려해 중복을 줄이되 연구자의 고유한 관찰, 판단이 달라진 이유, 미결정 사항과 인용의 범위를 유지합니다. 설명 언어와 원고 언어를 따로 지정할 수 있습니다. 윤문본에 남은 주장이 검증됐다는 의미는 아닙니다.
+- **[인용·수치 대조와 심사 대응](skills/integrated-paper-review/references/evidence_20261214.md)**에서는 문헌의 존재, 서지 정보, 본문의 근거를 따로 확인합니다. 원문을 확인하지 못한 단계는 `[unverified]`와 함께 이유를 표시합니다. 수치 검산에서는 같은 자료에서 보고한 최솟값·평균·최댓값처럼 서로 다른 위치의 값이 함께 성립하는지도 확인합니다. 심사자가 다르면 같은 질문도 별도 행에 둡니다. 문구가 바뀌었는지와 의문이 풀렸는지를 구분하고, 이전에 해결한 문제가 재발했는지도 확인합니다.
+- **[학술 윤문](skills/writing-editor/references/academic_20261214.md)**에서는 절별로 표현을 다듬고 지정한 범위만 수정합니다. 모호한 수치나 비교군은 보존하고 필요할 때만 본문 밖에 저자 확인 질문을 남깁니다. “교정본만”이면 질문을 생략합니다. 독자와 저자의 말투를 고려해 중복을 줄이되 연구자의 고유한 관찰, 판단이 달라진 이유, 미결정 사항과 인용의 범위를 유지합니다. 설명 언어와 원고 언어를 따로 지정할 수 있습니다. 윤문본에 남은 주장이 검증됐다는 의미는 아닙니다. 접속어나 반복 표현은 문맥을 보고 줄입니다. 고친 문장을 먼저 읽고 비교 대상·조건·결과 방향을 원문과 대조합니다.
 
 미공개 자료는 허용된 범위 안에서만 다루고 외부 조회를 기본 중단합니다. 학술지의 비공개 심사 의뢰는 해당 저널의 AI 이용·비밀유지 정책과 권한을 먼저 확인하세요. 이 절차는 에이전트가 따르는 지침이며 기기의 네트워크 설정을 바꾸지 않습니다.
 
@@ -49,11 +51,11 @@
 | 문장 교정·윤문 | `writing-editor` |
 | 둘 다 | 위 네 폴더 모두 |
 
-이전 버전을 쓰고 있다면 사용 중인 `integrated-paper-review`와 `writing-editor`를 각각 폴더 단위로 갱신합니다. 새 참고 문서인 `argument_20261214.md`와 `academic_20261214.md`도 각 스킬의 `references`에 포함해야 합니다. 같은 버전의 K-Dense 스킬 두 개는 그대로 사용할 수 있습니다. 이전 `paper-review-panel` 사용자는 역할 지침 다섯 개를 확인한 뒤 구형 폴더를 검색 경로 밖에 보관하고 `$integrated-paper-review`로 호출합니다.
+이전 버전을 쓰고 있다면 사용 중인 `integrated-paper-review`와 `writing-editor`를 각각 폴더 단위로 갱신합니다. 각 스킬의 `references`와 그 하위 폴더도 함께 갱신합니다. 같은 버전의 K-Dense 스킬 두 개는 그대로 사용할 수 있습니다. 이전 `paper-review-panel` 사용자는 역할 지침 다섯 개를 확인한 뒤 구형 폴더를 검색 경로 밖에 보관하고 `$integrated-paper-review`로 호출합니다.
 
 ## 역할별 검토
 
-`다섯 역할로 패널 리뷰해 줘`는 패널 의견을 종합합니다. `2번 비교 공정성만 검토해 줘`처럼 번호나 이름으로 한 역할만 지정할 수도 있습니다. 4번 회의적 독자는 저자의 논증을 먼저 설명한 뒤 검증합니다. 5번은 글의 구조와 독자 이해를 살핍니다. 이전 명칭인 ‘글쓰기·표현’으로 불러도 같은 역할을 수행합니다.
+`다섯 역할로 패널 리뷰해 줘`는 패널 의견을 종합합니다. `2번 비교 공정성만 검토해 줘`처럼 번호나 이름으로 한 역할만 지정할 수도 있습니다. 4번 회의적 독자는 저자의 논증을 먼저 설명한 뒤 검증합니다. 5번은 글의 구조를 살피고 독자가 관찰 사실·저자의 결론·연구의 의의를 어떻게 구분했는지 확인합니다. 이전 명칭인 ‘글쓰기·표현’으로 불러도 같은 역할을 수행합니다.
 
 다섯 역할을 독립적으로 실행하려면 하위 에이전트를 지원하는 환경이 필요합니다. `peer-review`의 선택적 점검 스크립트를 사용할 때는 Python 3.11 이상이 필요합니다.
 
@@ -61,6 +63,7 @@
 
 | 버전 | 변경 내용 | 설치용 ZIP |
 | --- | --- | --- |
+| [v2026.12.14.4](https://github.com/ZellKim/paper-review-ms/tree/main) | 질문별 결론과 한계, 서로 다른 수치의 관계, 독자의 해석을 확인합니다. 윤문에서는 문장 구조를 다듬은 뒤 의미를 다시 확인하며 접속어를 정해진 비율로 삭제하지 않습니다. [자료 기록](docs/review_sources_20261214.md) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/refs/heads/main.zip) |
 | [v2026.12.14.3](https://github.com/ZellKim/paper-review-ms/tree/81a746bb2923d2fd350331cdba371b6add3df526) | 논리 역개요, 연구계획서와 여러 결과의 종합 검토, 수정 영향·심사 의견 재발 확인을 보강했습니다. 윤문에는 절별 편집, 문체 견본 적용과 저자 확인을 추가했습니다. [자료 기록](https://github.com/ZellKim/paper-review-ms/blob/81a746bb2923d2fd350331cdba371b6add3df526/docs/review_sources_20261214.md) · [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/b2dd02965b360101decf892de82c2c0908e2444b...81a746bb2923d2fd350331cdba371b6add3df526) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/81a746bb2923d2fd350331cdba371b6add3df526.zip) |
 | [v2026.12.14.2](https://github.com/ZellKim/paper-review-ms/tree/b2dd02965b360101decf892de82c2c0908e2444b) | 가설·반론 검토, 인용과 수치 대조, 투고 규격과 심사 대응표를 추가했습니다. 윤문 시 저자의 관점, 미결정 사항과 인용 범위를 보존합니다. [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/e10371eefcf6adbab7a3d711c369f3d1ac035b4c...b2dd02965b360101decf892de82c2c0908e2444b) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/b2dd02965b360101decf892de82c2c0908e2444b.zip) |
 | [v2026.12.14](https://github.com/ZellKim/paper-review-ms/tree/e10371eefcf6adbab7a3d711c369f3d1ac035b4c) | 원고 전체의 논리 파악과 타당성 검토를 구분했습니다. 2·4·5번 역할의 검토 범위를 조정하고 문장 교정과 윤문을 별도 스킬 `writing-editor`로 분리했습니다. [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/9ee7c4fa74fac0453152795c3a6449b9da4f90ce...e10371eefcf6adbab7a3d711c369f3d1ac035b4c) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/e10371eefcf6adbab7a3d711c369f3d1ac035b4c.zip) |
@@ -68,14 +71,14 @@
 | [v2026.11.27](https://github.com/ZellKim/paper-review-ms/tree/6db75d4172447c27deb9b9d92c427dc05cd7702f) | 문단 논리 검토와 랩미팅 예상 질문·답변 준비를 각각 단독으로 요청할 수 있습니다. 통합 리뷰도 요청하면 독립 패널 검토와 독자 실습을 먼저 진행합니다. [직전 버전과 비교](https://github.com/ZellKim/paper-review-ms/compare/192f99c94763a36e5634543f9511ab56879c9ce0...6db75d4172447c27deb9b9d92c427dc05cd7702f) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/6db75d4172447c27deb9b9d92c427dc05cd7702f.zip) |
 | [v2026.11.25](https://github.com/ZellKim/paper-review-ms/tree/192f99c94763a36e5634543f9511ab56879c9ce0) | 전체 재검토와 변경 사항 확인의 범위를 구분하고, 기존 검증을 재사용했을 때 심사평에 밝히도록 했습니다. | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/192f99c94763a36e5634543f9511ab56879c9ce0.zip) |
 
-배포 버전은 스킬을 갱신한 날짜로 `vYYYY.MM.DD`를 붙입니다. 같은 날 다시 배포하면 `.2`, `.3`을 차례로 붙입니다. 새 버전을 배포할 때는 변경한 스킬과 이 표를 함께 커밋하고, 커밋 제목에 버전을 적습니다. 배포 커밋이 만들어지면 그 커밋의 파일 목록과 ZIP 링크를 표에 기록합니다. [배포 커밋 이력](https://github.com/ZellKim/paper-review-ms/commits/main/)
+배포 버전은 스킬을 갱신한 날짜로 `vYYYY.MM.DD`를 붙입니다. 같은 날 다시 배포하면 `.2`, `.3`, `.4` 등을 차례로 붙입니다. 새 버전을 배포할 때는 변경한 스킬과 이 표를 함께 커밋하고, 커밋 제목에 버전을 적습니다. 배포 커밋이 만들어지면 그 커밋의 파일 목록과 ZIP 링크를 표에 기록합니다. [배포 커밋 이력](https://github.com/ZellKim/paper-review-ms/commits/main/)
 
 ## 구성과 출처
 
 | 스킬 | 출처와 버전 | 용도 |
 | --- | --- | --- |
-| `integrated-paper-review` | 자체 스킬, v2026.12.14.3 | 역개요, 근거·설계 검증, 패널과 심사평, 랩미팅·투고·심사 대응 |
-| `writing-editor` | v2026.12.14.3 | 저자의 관점과 의미를 보존하는 교정·윤문, 분량 조절, 용어·문체·표기 일관성 |
+| `integrated-paper-review` | 자체 스킬, v2026.12.14.4 | 역개요, 근거·설계 검증, 패널과 심사평, 랩미팅·투고·심사 대응 |
+| `writing-editor` | v2026.12.14.4 | 저자의 관점과 의미를 보존하는 교정·윤문, 분량 조절, 용어·문체·표기 일관성 |
 | `scientific-critical-thinking` | K-Dense Inc., 1.5, MIT | 과학적 주장과 근거 평가 |
 | `peer-review` | K-Dense Inc., 2.4, MIT | 근거를 명시한 심사평과 점검 양식 |
 
@@ -87,7 +90,7 @@ K-Dense 고지를 보존하고 두 스킬을 개별로 복사하거나 재배포
 
 - `grammar`, `korean`, `style`은 [Dale Seo의 korean-skills](https://github.com/DaleSeo/korean-skills)의 문법·한국어 표현·스타일 자료입니다. 두 파일의 상호 참조 경로를 폴더 구성에 맞게 조정했습니다. [MIT 원문](skills/writing-editor/references/LICENSE)
 - 영어 편집 예시는 Siqi Chen의 Humanizer 2.8.2를 바탕으로 편집했습니다. [MIT 원문](skills/writing-editor/references/english/LICENSE)
-- 한국어 윤문 유형과 예시는 epoko77-ai의 자료입니다. [MIT 원문](skills/writing-editor/references/rewriting/LICENSE)
+- 한국어 윤문 유형과 예시는 epoko77-ai의 자료를 바탕으로 수정했습니다. 학술 원고에서는 근거·한정어·주장 강도의 보존을 우선합니다. [MIT 원문](skills/writing-editor/references/rewriting/LICENSE)
 
 윤문 참고 자료에 등장하는 원 프로젝트의 검증 스크립트는 포함하지 않습니다. 이 스킬로 글의 작성자나 AI 사용 여부를 판정하지 않습니다.
 
