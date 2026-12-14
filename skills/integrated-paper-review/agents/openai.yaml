@@ -1,4 +1,4 @@
 interface:
   display_name: "통합 논문 리뷰 패널"
-  short_description: "논문·보고서의 독립 패널, 역할별 검토, 독자 판단과 저자용 심사평"
-  default_prompt: "$integrated-paper-review로 이 원고를 검토하고, 독자가 최종 파일만으로 내린 판단을 포함해 심사평을 작성해 줘."
+  short_description: "논리 구조 파악, 타당성 검토, 독립 패널과 저자용 심사평"
+  default_prompt: "$integrated-paper-review로 이 원고의 논리 구조와 타당성을 검토하고, 독자가 최종 파일만으로 내린 판단을 포함해 저자용 심사평을 작성해 줘."

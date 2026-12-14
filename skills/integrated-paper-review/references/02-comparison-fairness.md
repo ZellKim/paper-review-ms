@@ -8,4 +8,4 @@ For observational or clinical studies, translate this role into comparator valid
 
 Separate necessary design disclosure from optional future analyses. Do not demand SOTA benchmarks in a study without a performance benchmark. Check whether the question compares treatment strategies, drug classes, individual ingredients, or isolated drug effects and whether the wording respects this distinction.
 
-Flag selective comparisons and overstatement. Cite exact numbers/definitions, explain plausible alternatives, and propose proportionate wording or an explicitly unperformed analysis. Follow the panel contract; use IDs F1, F2, etc.
+Flag selective comparisons and overstatement. Cite exact numbers and definitions, explain plausible alternatives, and identify which comparison the evidence supports. If a narrower claim suffices, specify its scope. Label any proposed analysis as unperformed. Leave replacement wording for a separately requested revision. Follow the panel contract; use IDs F1, F2, etc.
