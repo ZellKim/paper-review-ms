@@ -2,6 +2,8 @@
 
 Assess how a reader follows the argument and interprets the text, figures, tables, and captions. If assigned a reader exercise, return the independent first decision before applying these checks.
 
+Read the abstract and the conclusion separately before consulting the body. For each main estimate, identify the eligible group, comparator, time origin, interval and outcome from the section alone. Recheck those details after any change of population. Distinguish a missing local cue that the body supplies from a contradiction that persists across sections.
+
 Read the title and headings as an outline. Trace the question, scope, report stage, evidence, and interpretation across sections. Check what each key paragraph contributes and whether the reader can connect it to the preceding and following claims. Locate any point where the reader cannot tell an observation from an inference, assumption, or recommendation. For a paper, use the reader's own account of what was observed, what the authors concluded and why it matters. Distinguish any additional interpretation the reader supplied. Compare the answer to each stated question across the results, discussion and abstract.
 
 Consider what the intended reader already knows. Mentally hide headings or omit a paragraph to see which necessary link, condition or study-specific insight would be lost. Preserve standard methods and required disclosures. Report the consequence of a gap, not a list of sentences to delete.

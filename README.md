@@ -31,10 +31,10 @@
 
 ## 결과를 읽는 법
 
-- **[역개요와 연구설계 검토](skills/integrated-paper-review/references/argument_20261214.md)**에서는 문단의 요지와 근거를 연결합니다. 타당성 검토에서는 질문에서 필요한 분석을 찾고, 결론에서 실제 근거로 되돌아갑니다. 계획서에는 목표별로 실행에 필요한 자료와 실패 시 대안을 짚습니다. 각 한계가 영향을 주는 결과와 실제 보완 분석을 연결해 남아 있는 불확실성을 밝힙니다.
+- **[역개요와 연구설계 검토](skills/integrated-paper-review/references/argument_20261214.md)**에서는 문단의 요지와 근거를 연결합니다. 타당성 검토에서는 질문에서 필요한 분석을 찾고, 결론에서 실제 근거로 되돌아갑니다. 계획서에는 목표별로 실행에 필요한 자료와 실패 시 대안을 짚습니다. 초록과 결론을 따로 읽은 뒤 본문과 비교합니다. 모형 전체와 개별 변수의 검정 대상을 구분하고 보완 분석 뒤에도 남는 한계를 해당 결과에 연결합니다.
 - **논리 검토**에서는 저자가 관찰한 사실과 해석, 반론을 구분합니다. 한 문단을 빼면 사라지는 근거나 조건을 짚고, 가설과 어긋날 관찰도 살펴봅니다.
-- **[인용·수치 대조와 심사 대응](skills/integrated-paper-review/references/evidence_20261214.md)**에서는 문헌의 존재, 서지 정보, 본문의 근거를 따로 확인합니다. 원문을 확인하지 못한 단계는 `[unverified]`와 함께 이유를 표시합니다. 수치 검산에서는 같은 자료에서 보고한 최솟값·평균·최댓값처럼 서로 다른 위치의 값이 함께 성립하는지도 확인합니다. 심사자가 다르면 같은 질문도 별도 행에 둡니다. 문구가 바뀌었는지와 의문이 풀렸는지를 구분하고, 이전에 해결한 문제가 재발했는지도 확인합니다.
-- **[학술 윤문](skills/writing-editor/references/academic_20261214.md)**에서는 절별로 표현을 다듬고 지정한 범위만 수정합니다. 모호한 수치나 비교군은 보존하고 필요할 때만 본문 밖에 저자 확인 질문을 남깁니다. “교정본만”이면 질문을 생략합니다. 독자와 저자의 말투를 고려해 중복을 줄이되 연구자의 고유한 관찰, 판단이 달라진 이유, 미결정 사항과 인용의 범위를 유지합니다. 설명 언어와 원고 언어를 따로 지정할 수 있습니다. 윤문본에 남은 주장이 검증됐다는 의미는 아닙니다. 접속어나 반복 표현은 문맥을 보고 줄입니다. 고친 문장을 먼저 읽고 비교 대상·조건·결과 방향을 원문과 대조합니다.
+- **[인용·수치 대조와 심사 대응](skills/integrated-paper-review/references/evidence_20261214.md)**에서는 문헌의 존재, 서지 정보, 본문의 근거를 따로 확인합니다. 원문을 확인하지 못한 단계는 `[unverified]`와 함께 이유를 표시합니다. 주요 수치를 표·각주·그림과 분석 출력까지 추적합니다. 원값을 확인할 수 없으면 어디까지 대조했는지, 어떤 자료가 더 필요한지 밝힙니다. 심사자가 다르면 같은 질문도 별도 행에 둡니다. 재검토에서는 독립적으로 읽은 뒤 이전 의견에 비춰 누락과 재발을 확인합니다.
+- **[학술 윤문](skills/writing-editor/references/academic_20261214.md)**에서는 절별로 표현을 다듬고 지정한 범위만 수정합니다. 모호한 수치나 비교군은 보존하고 필요할 때만 본문 밖에 저자 확인 질문을 남깁니다. “교정본만”이면 질문을 생략합니다. 독자와 저자의 말투를 고려해 중복을 줄이되 연구자의 고유한 관찰, 판단이 달라진 이유, 미결정 사항과 인용의 범위를 유지합니다. 설명 언어와 원고 언어를 따로 지정할 수 있습니다. 윤문본에 남은 주장이 검증됐다는 의미는 아닙니다. 초록에서 집단이 바뀌면 비율의 분모와 관찰 시작점이 분명한지 확인합니다. 연구 근거가 제한적이라는 표현을 연구 편수가 적다는 뜻으로 바꾸지 않습니다. 문장을 줄인 뒤 뜻이 흐려지면 원문을 살립니다.
 
 미공개 자료는 허용된 범위 안에서만 다루고 외부 조회를 기본 중단합니다. 학술지의 비공개 심사 의뢰는 해당 저널의 AI 이용·비밀유지 정책과 권한을 먼저 확인하세요. 이 절차는 에이전트가 따르는 지침이며 기기의 네트워크 설정을 바꾸지 않습니다.
 
@@ -63,6 +63,7 @@
 
 | 버전 | 변경 내용 | 설치용 ZIP |
 | --- | --- | --- |
+| [v2026.12.14.5](https://github.com/ZellKim/paper-review-ms/tree/main) | 주요 수치와 분석 출력의 연결, 모형별 검정과 남은 한계, 재검토에서 빠진 의견을 확인합니다. 윤문에서는 초록·결론을 따로 읽고 분모, 시점, 연구 공백의 의미를 보존합니다. [자료 기록](docs/review_sources_20261214.md) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/refs/heads/main.zip) |
 | [v2026.12.14.4](https://github.com/ZellKim/paper-review-ms/tree/f11641e9424a6c9b054b6bc400498bf267416e73) | 질문별 결론과 한계, 서로 다른 수치의 관계, 독자의 해석을 확인합니다. 윤문에서는 문장 구조를 다듬은 뒤 의미를 다시 확인하며 접속어를 정해진 비율로 삭제하지 않습니다. [자료 기록](https://github.com/ZellKim/paper-review-ms/blob/f11641e9424a6c9b054b6bc400498bf267416e73/docs/review_sources_20261214.md) · [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/81a746bb2923d2fd350331cdba371b6add3df526...f11641e9424a6c9b054b6bc400498bf267416e73) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/f11641e9424a6c9b054b6bc400498bf267416e73.zip) |
 | [v2026.12.14.3](https://github.com/ZellKim/paper-review-ms/tree/81a746bb2923d2fd350331cdba371b6add3df526) | 논리 역개요, 연구계획서와 여러 결과의 종합 검토, 수정 영향·심사 의견 재발 확인을 보강했습니다. 윤문에는 절별 편집, 문체 견본 적용과 저자 확인을 추가했습니다. [자료 기록](https://github.com/ZellKim/paper-review-ms/blob/81a746bb2923d2fd350331cdba371b6add3df526/docs/review_sources_20261214.md) · [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/b2dd02965b360101decf892de82c2c0908e2444b...81a746bb2923d2fd350331cdba371b6add3df526) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/81a746bb2923d2fd350331cdba371b6add3df526.zip) |
 | [v2026.12.14.2](https://github.com/ZellKim/paper-review-ms/tree/b2dd02965b360101decf892de82c2c0908e2444b) | 가설·반론 검토, 인용과 수치 대조, 투고 규격과 심사 대응표를 추가했습니다. 윤문 시 저자의 관점, 미결정 사항과 인용 범위를 보존합니다. [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/e10371eefcf6adbab7a3d711c369f3d1ac035b4c...b2dd02965b360101decf892de82c2c0908e2444b) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/b2dd02965b360101decf892de82c2c0908e2444b.zip) |
@@ -77,8 +78,8 @@
 
 | 스킬 | 출처와 버전 | 용도 |
 | --- | --- | --- |
-| `integrated-paper-review` | 자체 스킬, v2026.12.14.4 | 역개요, 근거·설계 검증, 패널과 심사평, 랩미팅·투고·심사 대응 |
-| `writing-editor` | v2026.12.14.4 | 저자의 관점과 의미를 보존하는 교정·윤문, 분량 조절, 용어·문체·표기 일관성 |
+| `integrated-paper-review` | 자체 스킬, v2026.12.14.5 | 역개요, 근거·설계 검증, 패널과 심사평, 랩미팅·투고·심사 대응 |
+| `writing-editor` | v2026.12.14.5 | 저자의 관점과 의미를 보존하는 교정·윤문, 분량 조절, 용어·문체·표기 일관성 |
 | `scientific-critical-thinking` | K-Dense Inc., 1.5, MIT | 과학적 주장과 근거 평가 |
 | `peer-review` | K-Dense Inc., 2.4, MIT | 근거를 명시한 심사평과 점검 양식 |
 
