@@ -22,12 +22,23 @@
 | 수정 확인 | `$integrated-paper-review 심사 의견과 두 판본을 비교해 부분 해결된 문제와 다시 생긴 문제를 구분해 줘.` |
 | 통합 리뷰 | `$integrated-paper-review 원고와 부록을 검토하고 독자의 판단을 포함해 저자용 심사평을 작성해 줘.` |
 | 문장만 다듬기 | `$writing-editor 초록의 의미와 수치를 유지하면서 번역투를 다듬어 줘.` |
+| 일반 윤문 | `$writing-editor 본문을 간결하고 자연스럽게 윤문해 줘. 설명이 필요한 조건은 남겨 줘.` |
+| 저널 분량 제한용 압축 | `$writing-editor 영문 초록만 절 제목 제외 250단어 이내로 압축해 줘. 전후 단어 수도 알려 줘.` |
+| 범위별 적용 | `$writing-editor 국문 초록은 공백 포함 800자 이내로 줄이고 본문은 일반 윤문해 줘.` |
 | 절별 윤문 | `$writing-editor 방법과 표를 참고해 영문 결과 2문단만 다듬어 줘. 수치가 충돌하면 본문 뒤에 질문으로 남겨 줘.` |
 | 조건과 비교 대상 | `$writing-editor 긴 명사구와 삽입구를 풀어 줘. 보정 전후의 대조, 관찰 기간, 불확실성과 인용 범위를 유지해 줘.` |
 | 저자 문체 | `$writing-editor 이전 논문의 어조와 용어를 참고해 이 초록을 줄이고 교정본만 줘.` |
 | 검토와 윤문 함께 하기 | `$integrated-paper-review 논리적 비약을 검토한 다음 $writing-editor로 문장을 다듬어 줘. 검토 결과와 윤문본을 따로 보여 줘.` |
 
 논리 파악은 글이 전개되는 순서대로 주장과 근거를 연결하고, 원문에 적힌 전제와 독자가 추론한 전제를 구분합니다. 타당성 검토를 요청하면 각 연결이 성립하는지까지 살핍니다. 검토 의견을 반영해 결론의 범위까지 바꾸려면 내용 수정도 요청하세요.
+
+## 윤문 모드 선택
+
+한 번 설치한 `writing-editor`에서 요청에 따라 모드를 고릅니다. 모드 이름을 직접 지정해도 됩니다.
+
+- [일반 윤문](skills/writing-editor/references/general_20261214.md)은 “간결하게”, “자연스럽게” 같은 요청에 적용합니다. 독자가 조건과 수치를 한 번에 읽도록 다듬습니다. 더 명료한 문장을 위해 분량은 달라질 수 있습니다.
+- [분량 제한용 압축](skills/writing-editor/references/limits_20261214.md)은 단어 수, 글자 수, 감축률이나 투고처의 분량 제한이 주어졌을 때 적용합니다. 초록에만 상한이 있으면 본문에는 그 조건을 적용하지 않습니다. 원고와 계산 내역은 구분합니다.
+- 두 모드 모두 원문의 해석 범위와 수치, 분모, 인용을 지킵니다. 필수 조건을 지키면서 상한을 맞출 수 없다면 남은 초과량과 저자의 결정이 필요한 내용을 알립니다.
 
 ## 결과를 읽는 법
 
@@ -63,6 +74,7 @@
 
 | 버전 | 변경 내용 | 설치용 ZIP |
 | --- | --- | --- |
+| [v2026.12.14.7](https://github.com/ZellKim/paper-review-ms/tree/main) | 일반 윤문과 분량 제한용 압축을 분리했습니다. 일반 윤문은 문장의 흐름을, 압축은 지정한 범위와 단위에 따른 최종 분량을 확인합니다. 두 모드에서 수치·분모·주장 범위를 원문과 대조합니다. | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/refs/heads/main.zip) |
 | [v2026.12.14.6](https://github.com/ZellKim/paper-review-ms/tree/cfdaaa7af81fbd477d166c162d11c244b5d63a19) | 연구설계별 기준일·측정 경계와 기간 계산, 기록의 해석 범위를 점검합니다. 윤문에서는 표의 분모와 분포 방향을 유지하고 조건을 보존한 채 중복을 줄입니다. [자료 기록](https://github.com/ZellKim/paper-review-ms/blob/cfdaaa7af81fbd477d166c162d11c244b5d63a19/docs/review_sources_20261214.md) · [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/528c78e8d53747129d729c98d63f2890fd0d82fd...cfdaaa7af81fbd477d166c162d11c244b5d63a19) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/cfdaaa7af81fbd477d166c162d11c244b5d63a19.zip) |
 | [v2026.12.14.5](https://github.com/ZellKim/paper-review-ms/tree/528c78e8d53747129d729c98d63f2890fd0d82fd) | 주요 수치와 분석 출력의 연결, 모형별 검정과 남은 한계, 재검토에서 빠진 의견을 확인합니다. 윤문에서는 초록·결론을 따로 읽고 분모, 시점, 연구 공백의 의미를 보존합니다. [자료 기록](https://github.com/ZellKim/paper-review-ms/blob/528c78e8d53747129d729c98d63f2890fd0d82fd/docs/review_sources_20261214.md) · [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/f11641e9424a6c9b054b6bc400498bf267416e73...528c78e8d53747129d729c98d63f2890fd0d82fd) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/528c78e8d53747129d729c98d63f2890fd0d82fd.zip) |
 | [v2026.12.14.4](https://github.com/ZellKim/paper-review-ms/tree/f11641e9424a6c9b054b6bc400498bf267416e73) | 질문별 결론과 한계, 서로 다른 수치의 관계, 독자의 해석을 확인합니다. 윤문에서는 문장 구조를 다듬은 뒤 의미를 다시 확인하며 접속어를 정해진 비율로 삭제하지 않습니다. [자료 기록](https://github.com/ZellKim/paper-review-ms/blob/f11641e9424a6c9b054b6bc400498bf267416e73/docs/review_sources_20261214.md) · [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/81a746bb2923d2fd350331cdba371b6add3df526...f11641e9424a6c9b054b6bc400498bf267416e73) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/f11641e9424a6c9b054b6bc400498bf267416e73.zip) |
@@ -80,7 +92,7 @@
 | 스킬 | 출처와 버전 | 용도 |
 | --- | --- | --- |
 | `integrated-paper-review` | 자체 스킬, v2026.12.14.6 | 역개요, 근거·설계 검증, 패널과 심사평, 랩미팅·투고·심사 대응 |
-| `writing-editor` | v2026.12.14.6 | 저자의 관점과 의미를 보존하는 교정·윤문, 분량 조절, 용어·문체·표기 일관성 |
+| `writing-editor` | v2026.12.14.7 | 저자의 관점과 의미를 보존하는 교정·윤문, 분량 조절, 용어·문체·표기 일관성 |
 | `scientific-critical-thinking` | K-Dense Inc., 1.5, MIT | 과학적 주장과 근거 평가 |
 | `peer-review` | K-Dense Inc., 2.4, MIT | 근거를 명시한 심사평과 점검 양식 |
 
