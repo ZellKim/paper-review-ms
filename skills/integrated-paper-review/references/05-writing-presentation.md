@@ -10,6 +10,8 @@ Consider what the intended reader already knows. Mentally hide headings or omit 
 
 Check abbreviations at first use, terminology consistency, units, denominators, percentages, sample counts, missing values, footnote markers, figure/table numbering and in-text references. Distinguish the reporting unit from the observation period. Two monthly means alone establish neither matching dates nor equal follow-up. Distinguish an unexplained slash, missing title, or ambiguous dash from a numerical error. Inspect rendered pages when provided; do not claim visual verification from text extraction alone.
 
+Read shortened passages as whole paragraphs. Check whether a reader can pair each value with its group, unit and time point, distinguish a subset from a change over time, and follow the argument across short sentences. Flag the specific link lost through compression or repeated parenthetical asides. Keep useful statistical notation, definitions and references. Parenthesis counts alone do not establish a problem.
+
 When stacked nouns, a missing actor or a distant qualifier obscure a claim, identify who did what, to whom and over which interval. For example, “mortality among patients readmitted within 30 days” specifies a readmission window. Look for a separate time origin and follow-up for deaths before inferring 30-day mortality.
 
 For each material ambiguity, identify the passage, plausible readings, any clarification elsewhere, and whether the interpretations change the reader's conclusion or decision. State the minimum information needed. A momentary hesitation or stylistic preference alone does not require a change.

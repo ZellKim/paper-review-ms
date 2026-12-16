@@ -74,6 +74,7 @@
 
 | 버전 | 변경 내용 | 설치용 ZIP |
 | --- | --- | --- |
+| v2026.12.16 | 원고를 줄일 때 대상과 수치의 관계를 문장 안에 남기고, 조건과 비교값을 괄호에 몰아넣지 않도록 했습니다. 독자 이해 검토에서 짧게 끊은 문장 사이의 연결도 확인합니다. | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/refs/heads/main.zip) |
 | [v2026.12.14.7](https://github.com/ZellKim/paper-review-ms/tree/d7d5202a4a7a0d7e84e6a183f37b55d1468d6c30) | 일반 윤문과 분량 제한용 압축을 분리했습니다. 일반 윤문은 문장의 흐름을, 압축은 지정한 범위와 단위에 따른 최종 분량을 확인합니다. 두 모드에서 수치·분모·주장 범위를 원문과 대조합니다. [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/cfdaaa7af81fbd477d166c162d11c244b5d63a19...d7d5202a4a7a0d7e84e6a183f37b55d1468d6c30) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/d7d5202a4a7a0d7e84e6a183f37b55d1468d6c30.zip) |
 | [v2026.12.14.6](https://github.com/ZellKim/paper-review-ms/tree/cfdaaa7af81fbd477d166c162d11c244b5d63a19) | 연구설계별 기준일·측정 경계와 기간 계산, 기록의 해석 범위를 점검합니다. 윤문에서는 표의 분모와 분포 방향을 유지하고 조건을 보존한 채 중복을 줄입니다. [자료 기록](https://github.com/ZellKim/paper-review-ms/blob/cfdaaa7af81fbd477d166c162d11c244b5d63a19/docs/review_sources_20261214.md) · [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/528c78e8d53747129d729c98d63f2890fd0d82fd...cfdaaa7af81fbd477d166c162d11c244b5d63a19) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/cfdaaa7af81fbd477d166c162d11c244b5d63a19.zip) |
 | [v2026.12.14.5](https://github.com/ZellKim/paper-review-ms/tree/528c78e8d53747129d729c98d63f2890fd0d82fd) | 주요 수치와 분석 출력의 연결, 모형별 검정과 남은 한계, 재검토에서 빠진 의견을 확인합니다. 윤문에서는 초록·결론을 따로 읽고 분모, 시점, 연구 공백의 의미를 보존합니다. [자료 기록](https://github.com/ZellKim/paper-review-ms/blob/528c78e8d53747129d729c98d63f2890fd0d82fd/docs/review_sources_20261214.md) · [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/f11641e9424a6c9b054b6bc400498bf267416e73...528c78e8d53747129d729c98d63f2890fd0d82fd) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/528c78e8d53747129d729c98d63f2890fd0d82fd.zip) |
@@ -91,7 +92,7 @@
 
 | 스킬 | 출처와 버전 | 용도 |
 | --- | --- | --- |
-| `integrated-paper-review` | 자체 스킬, v2026.12.14.6 | 역개요, 근거·설계 검증, 패널과 심사평, 랩미팅·투고·심사 대응 |
+| `integrated-paper-review` | 자체 스킬, v2026.12.16 | 역개요, 근거·설계 검증, 패널과 심사평, 랩미팅·투고·심사 대응 |
 | `writing-editor` | v2026.12.14.7 | 저자의 관점과 의미를 보존하는 교정·윤문, 분량 조절, 용어·문체·표기 일관성 |
 | `scientific-critical-thinking` | K-Dense Inc., 1.5, MIT | 과학적 주장과 근거 평가 |
 | `peer-review` | K-Dense Inc., 2.4, MIT | 근거를 명시한 심사평과 점검 양식 |
