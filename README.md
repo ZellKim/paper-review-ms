@@ -45,6 +45,7 @@
 - **[역개요와 연구설계 검토](skills/integrated-paper-review/references/argument_20261214.md)**에서는 문단의 요지와 근거를 연결합니다. 타당성 검토에서는 질문에서 필요한 분석을 찾고, 결론에서 실제 근거로 되돌아갑니다. 계획서에는 목표별로 실행에 필요한 자료와 실패 시 대안을 짚습니다. 초록과 결론을 따로 읽은 뒤 본문과 비교합니다. 모형 전체와 개별 변수의 검정 대상을 구분하고 보완 분석 뒤에도 남는 한계를 해당 결과에 연결합니다.
 - **논리 검토**에서는 저자가 관찰한 사실과 해석, 반론을 구분합니다. 한 문단을 빼면 사라지는 근거나 조건을 짚고, 가설과 어긋날 관찰도 살펴봅니다. 다른 연구자가 같은 대상을 선정할 수 있도록 기준일, 관찰 자격, 측정 단위와 경계값을 원문에서 확인합니다. 기록으로 파악할 수 있는 행위와 근거가 더 필요한 해석을 구분합니다.
 - **[인용·수치 대조와 심사 대응](skills/integrated-paper-review/references/evidence_20261214.md)**에서는 문헌의 존재, 서지 정보, 본문의 근거를 따로 확인합니다. 원문을 확인하지 못한 단계는 `[unverified]`와 함께 이유를 표시합니다. 주요 수치를 표·각주·그림과 분석 출력까지 추적합니다. 기간을 더한 값과 실제 관찰 범위를 대조하고, 분자와 분모가 있으면 표시 비율도 다시 계산합니다. 원값을 확인할 수 없으면 어디까지 대조했는지, 어떤 자료가 더 필요한지 밝힙니다. 심사자가 다르면 같은 질문도 별도 행에 둡니다. 재검토에서는 독립적으로 읽은 뒤 이전 의견에 비춰 누락과 재발을 확인합니다.
+- **[Lean 4 조건 검증](skills/integrated-paper-review/references/evidence_20261214.md#lean-4-조건-검증)**은 여러 조건을 함께 확인해야 중요한 판단을 내릴 수 있을 때 자동으로 적용합니다. 예를 들어 반올림한 하위군 비율과 전체 비율이 양립하는지, 제외 인원이 겹치는지, 모든 등록자가 정해진 추적 기간을 채울 수 있는지 살핍니다. 패널에서는 독립 의견과 독자의 첫 답을 받은 뒤 총괄자가 검증합니다. 단순 계산이나 윤문에는 쓰지 않습니다.
 - **[학술 윤문](skills/writing-editor/references/academic_20261214.md)**에서는 절별로 표현을 다듬고 지정한 범위만 수정합니다. 모호한 수치나 비교군은 보존하고 필요할 때만 본문 밖에 저자 확인 질문을 남깁니다. “교정본만”이면 질문을 생략합니다. 독자와 저자의 말투를 고려해 중복을 줄이되 연구자의 고유한 관찰, 판단이 달라진 이유, 미결정 사항과 인용의 범위를 유지합니다. 설명 언어와 원고 언어를 따로 지정할 수 있습니다. 윤문본에 남은 주장이 검증됐다는 의미는 아닙니다. 초록에서 집단이 바뀌면 비율의 분모와 관찰 시작점이 분명한지 확인합니다. 연구 근거가 제한적이라는 표현을 연구 편수가 적다는 뜻으로 바꾸지 않습니다. 표의 행과 열에서 무엇을 기준으로 어떤 분포를 계산했는지 확인합니다. 의미와 불확실성을 보존한 뒤 반복 설명을 줄이고 맞춤법을 확인합니다.
 
 미공개 자료는 허용된 범위 안에서만 다루고 외부 조회를 기본 중단합니다. 학술지의 비공개 심사 의뢰는 해당 저널의 AI 이용·비밀유지 정책과 권한을 먼저 확인하세요. 이 절차는 에이전트가 따르는 지침이며 기기의 네트워크 설정을 바꾸지 않습니다.
@@ -62,7 +63,9 @@
 | 문장 교정·윤문 | `writing-editor` |
 | 둘 다 | 위 네 폴더 모두 |
 
-이전 버전을 쓰고 있다면 사용 중인 `integrated-paper-review`와 `writing-editor`를 각각 폴더 단위로 갱신합니다. 각 스킬의 `references`와 그 하위 폴더도 함께 갱신합니다. 같은 버전의 K-Dense 스킬 두 개는 그대로 사용할 수 있습니다. 이전 `paper-review-panel` 사용자는 역할 지침 다섯 개를 확인한 뒤 구형 폴더를 검색 경로 밖에 보관하고 `$integrated-paper-review`로 호출합니다.
+이전 버전을 쓰고 있다면 사용 중인 `integrated-paper-review`와 `writing-editor`를 각각 폴더 단위로 갱신합니다. 각 스킬의 `references`와 `integrated-paper-review/lean` 폴더도 함께 갱신합니다. 같은 버전의 K-Dense 스킬 두 개는 그대로 사용할 수 있습니다. 이전 `paper-review-panel` 사용자는 역할 지침 다섯 개를 확인한 뒤 구형 폴더를 검색 경로 밖에 보관하고 `$integrated-paper-review`로 호출합니다.
+
+Lean 4는 선택 사항입니다. 로컬에서 `lean --version`으로 설치를 확인할 수 있습니다. Lean을 쓸 수 없으면 가능한 값의 범위와 경계 사례를 직접 확인하고 검증한 범위를 밝힙니다.
 
 ## 역할별 검토
 
@@ -72,8 +75,9 @@
 
 ## 버전 이력
 
-| 버전 | 변경 내용 | 설치용 ZIP |
+| 버전 | 변경 내용 | 배포 파일 |
 | --- | --- | --- |
+| v2026.12.19 | 통합 논문 검토에 필요한 경우에만 Lean 4를 사용합니다. 반올림 비율, 제외 인원, 추적 기간과 핵심 주장의 반례를 검증하고 수정본에서 영향받은 판단을 다시 확인합니다. | [스킬 폴더](skills/integrated-paper-review) |
 | [v2026.12.16](https://github.com/ZellKim/paper-review-ms/tree/12027906c90197eb6ca7e23565a02383f7e071d8) | 원고를 줄일 때 대상과 수치의 관계를 문장 안에 남기고, 조건과 비교값을 괄호에 몰아넣지 않도록 했습니다. 독자 이해 검토에서 짧게 끊은 문장 사이의 연결도 확인합니다. [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/d7d5202a4a7a0d7e84e6a183f37b55d1468d6c30...12027906c90197eb6ca7e23565a02383f7e071d8) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/12027906c90197eb6ca7e23565a02383f7e071d8.zip) |
 | [v2026.12.14.7](https://github.com/ZellKim/paper-review-ms/tree/d7d5202a4a7a0d7e84e6a183f37b55d1468d6c30) | 일반 윤문과 분량 제한용 압축을 분리했습니다. 일반 윤문은 문장의 흐름을, 압축은 지정한 범위와 단위에 따른 최종 분량을 확인합니다. 두 모드에서 수치·분모·주장 범위를 원문과 대조합니다. [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/cfdaaa7af81fbd477d166c162d11c244b5d63a19...d7d5202a4a7a0d7e84e6a183f37b55d1468d6c30) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/d7d5202a4a7a0d7e84e6a183f37b55d1468d6c30.zip) |
 | [v2026.12.14.6](https://github.com/ZellKim/paper-review-ms/tree/cfdaaa7af81fbd477d166c162d11c244b5d63a19) | 연구설계별 기준일·측정 경계와 기간 계산, 기록의 해석 범위를 점검합니다. 윤문에서는 표의 분모와 분포 방향을 유지하고 조건을 보존한 채 중복을 줄입니다. [자료 기록](https://github.com/ZellKim/paper-review-ms/blob/cfdaaa7af81fbd477d166c162d11c244b5d63a19/docs/review_sources_20261214.md) · [직전 배포본과 비교](https://github.com/ZellKim/paper-review-ms/compare/528c78e8d53747129d729c98d63f2890fd0d82fd...cfdaaa7af81fbd477d166c162d11c244b5d63a19) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/cfdaaa7af81fbd477d166c162d11c244b5d63a19.zip) |
@@ -86,13 +90,13 @@
 | [v2026.11.27](https://github.com/ZellKim/paper-review-ms/tree/6db75d4172447c27deb9b9d92c427dc05cd7702f) | 문단 논리 검토와 랩미팅 예상 질문·답변 준비를 각각 단독으로 요청할 수 있습니다. 통합 리뷰도 요청하면 독립 패널 검토와 독자 실습을 먼저 진행합니다. [직전 버전과 비교](https://github.com/ZellKim/paper-review-ms/compare/192f99c94763a36e5634543f9511ab56879c9ce0...6db75d4172447c27deb9b9d92c427dc05cd7702f) | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/6db75d4172447c27deb9b9d92c427dc05cd7702f.zip) |
 | [v2026.11.25](https://github.com/ZellKim/paper-review-ms/tree/192f99c94763a36e5634543f9511ab56879c9ce0) | 전체 재검토와 변경 사항 확인의 범위를 구분하고, 기존 검증을 재사용했을 때 심사평에 밝히도록 했습니다. | [ZIP](https://github.com/ZellKim/paper-review-ms/archive/192f99c94763a36e5634543f9511ab56879c9ce0.zip) |
 
-배포 버전은 스킬을 갱신한 날짜로 `vYYYY.MM.DD`를 붙입니다. 같은 날 다시 배포하면 `.2`, `.3`, `.4` 등을 차례로 붙입니다. 새 버전을 배포할 때는 변경한 스킬과 이 표를 함께 커밋하고, 커밋 제목에 버전을 적습니다. 배포 커밋이 만들어지면 그 커밋의 파일 목록과 ZIP 링크를 표에 기록합니다. [배포 커밋 이력](https://github.com/ZellKim/paper-review-ms/commits/main/)
+배포 버전은 스킬을 갱신한 날짜로 `vYYYY.MM.DD`를 붙입니다. 같은 날 다시 배포하면 `.2`, `.3`, `.4` 등을 차례로 붙입니다. 새 버전을 배포할 때는 변경한 스킬과 이 표를 함께 커밋하고, 커밋 제목에 버전을 적습니다. 배포 커밋이 만들어지면 해당 판본의 파일 목록과 직전 배포본과의 비교 링크를 표에 기록합니다. [배포 커밋 이력](https://github.com/ZellKim/paper-review-ms/commits/main/)
 
 ## 구성과 출처
 
 | 스킬 | 출처와 버전 | 용도 |
 | --- | --- | --- |
-| `integrated-paper-review` | 자체 스킬, v2026.12.16 | 역개요, 근거·설계 검증, 패널과 심사평, 랩미팅·투고·심사 대응 |
+| `integrated-paper-review` | 자체 스킬, v2026.12.19 | 역개요, 근거·설계 검증, 패널과 심사평, 랩미팅·투고·심사 대응 |
 | `writing-editor` | v2026.12.14.7 | 저자의 관점과 의미를 보존하는 교정·윤문, 분량 조절, 용어·문체·표기 일관성 |
 | `scientific-critical-thinking` | K-Dense Inc., 1.5, MIT | 과학적 주장과 근거 평가 |
 | `peer-review` | K-Dense Inc., 2.4, MIT | 근거를 명시한 심사평과 점검 양식 |
